@@ -1,0 +1,80 @@
+
+.nav-items{
+    display: flex;
+}
+.nav-items img {
+    max-width: 15%;
+    margin-top: -35px;
+}
+.nav-items select{
+    margin-left: 150px;
+    width: 160px;
+    height: 30px;
+    margin-top: 40px;
+    border-radius: 15px;
+    border: none;
+    background-color: #1A2A80;
+    color: aliceblue;
+    font-weight: bold;
+    padding-left: 5px;
+    letter-spacing: 2px;
+    outline: none;
+          box-shadow: 0 4px 12px rgba(255, 255, 255);
+      transition: all 0.3s ease;
+}
+.nav-items select:hover{
+    background-color: #7A85C1;
+}
+.categories option {
+    border: none;
+    background-color: #7A85C1;
+    outline: none;
+    letter-spacing: 2px;
+}
+
+.nav-items button {
+    width: 100px;
+    height: 30px;
+    border: none;
+    margin-top: 40px;
+    border-radius: 15px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+.login-btn{
+    margin-left: 20px;
+    background-color: transparent;
+    color: #1A2A80;
+    font-weight: bold;
+    font-size: 20px;
+}
+.login-btn:hover{
+    background-color: aliceblue;
+}
+.register-btn{
+    margin-left: 250px;
+    background-color: #1A2A80;
+    color: aliceblue;
+      box-shadow: 0 4px 12px rgba(255, 255, 255);
+      transition: all 0.3s ease;
+}
+.register-btn:hover{
+    background-color: #7A85C1;
+}
+.create-btn{
+    margin-left: 50px;
+    background-color: #1A2A80;
+    color: aliceblue;
+          box-shadow: 0 4px 12px rgba(255, 255, 255);
+      transition: all 0.3s ease;
+}
+.create-btn:hover{
+    background-color: #7A85C1;
+}
+.profile-icon{
+    margin-left: 50px;
+    margin-top: 40px;
+    color: #1A2A80;
+    font-size: 30px;
+}
+
